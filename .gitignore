@@ -75,12 +75,12 @@ web_modules/
 .parcel-cache
 
 # Next.js build output
-.next
+.next/
 out
 
 # Nuxt.js build / generate output
 .nuxt
-dist
+dist/
 .output
 
 # NitroJS
