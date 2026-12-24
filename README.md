@@ -1,2 +1,2 @@
 # CivicSense
-An A i powered platform for civic issue reporting and community services.
+An AI powered platform for civic issue reporting and community services.
